@@ -1,0 +1,10 @@
+.dart_tool/
+.flutter-plugins*
+.packages
+build/
+.idea/
+*.iml
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+coverage/
